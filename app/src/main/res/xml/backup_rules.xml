@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Auto Backup (API < 31): shared prefs only.
+  coin_faces/ lives under domain "file" and is not included, so it is not backed up.
+  See https://developer.android.com/guide/topics/data/autobackup
+-->
+<full-backup-content>
+    <include domain="sharedpref" path="." />
+</full-backup-content>

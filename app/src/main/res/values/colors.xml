@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colors (Compose palette lives in Colors.kt; XML kept for theme / future View use) -->
+    <color name="mainBg">#121417</color>
+    <color name="cardBg">#252A30</color>
+    <color name="wagerBg">#1A1720</color>
+    <color name="purp">#7D64A0</color>
+    <color name="purp1">#8B74AC</color>
+    <color name="purpIcon">#9C89B0</color>
+    <color name="purpMain">#AC98C7</color>
+    <color name="purp4">#c5b9d3</color>
+    <color name="purp5">#dcd2e6</color>
+    <color name="purpDark">#5E4B79</color>
+    <color name="border">#5E4B79</color>
+
+    <!-- Strings -->
+    <string name="appName">RNGesus</string>
+
+    <!-- Dimens -->
+    <dimen name="xMargin">12dp</dimen>
+    <dimen name="cardSpace">12dp</dimen>
+</resources>

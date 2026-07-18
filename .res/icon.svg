@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="700"
+   height="700"
+   viewBox="0 -3 700 700"
+   version="1.1"
+   id="svg1"
+   sodipodi:docname="bitmap.svg"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="2.61"
+     inkscape:cx="350"
+     inkscape:cy="350"
+     inkscape:window-width="3840"
+     inkscape:window-height="2066"
+     inkscape:window-x="-11"
+     inkscape:window-y="-11"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="die" />
+  <!--
+    Face fills: change fill= on each face-* path.
+    Numbers: each uses a face-aligned matrix (origin at face center,
+    x-axis = baseline along face, y-axis = face "up"). Edit fill on num-*.
+  -->
+  <g
+     id="die"
+     stroke="#000000"
+     stroke-width="6"
+     stroke-linejoin="round">
+    <path
+       id="face-top-right"
+       fill="#7d64a0"
+       d="M 350,30 L 530,145 655,230 525,225 350,220 350,160 Z" />
+    <path
+       id="face-top-left"
+       fill="#5e4b79"
+       d="M 350,30 L 350,160 350,220 175,225 45,230 170,145 Z" />
+    <path
+       id="face-bottom-right"
+       fill="#8b74ac"
+       d="M 655,230 L 615,390 560,570 455,400 350,220 525,225 Z" />
+    <path
+       id="face-bottom-left"
+       fill="#ac98c7"
+       d="M 350,220 L 245,400 140,570 85,390 45,230 175,225 Z" />
+    <path
+       id="face-center"
+       fill="#9c89b0"
+       d="M 350,220 L 455,400 560,570 350,570 140,570 245,400 Z" />
+    <path
+       id="face-accent-left"
+       fill="#776e82"
+       d="M 45,230 L 69.339017,457.8057 140,570 Z" />
+    <path
+       id="face-accent-right"
+       fill="#776e82"
+       d="M 655,230 L 630.660983,457.8057 560,570 Z" />
+    <path
+       id="face-accent-bottom"
+       fill="#ac98c7"
+       d="M 140,570 L 350,664.04 560,570 Z" />
+    <!-- numbers: no stroke; middle/central anchor at local (0,0); matrix locks to face -->
+    <g
+       id="numbers"
+       fill="#000000"
+       stroke="none"
+       font-family="Consolas, monospace"
+       font-weight="700"
+       text-anchor="middle"
+       dominant-baseline="central">
+      <!-- center face: upright, axes aligned to flat base / vertical altitude -->
+      <text
+         id="num-20"
+         font-size="128"
+         transform="matrix(1,0,0,1,350,435)"
+         x="0"
+         y="0">20</text>
+      <!-- bottom-left: baseline down outer edge, up toward hub -->
+      <text
+         id="num-2"
+         font-size="120"
+         transform="matrix(0.292,0.956,-0.828,0.561,175,340)"
+         x="0"
+         y="0">2</text>
+      <!-- bottom-right: opposite rotation (not a glyph mirror) -->
+      <text
+         id="num-14"
+         font-size="110"
+         transform="matrix(0.292,-0.956,0.828,0.561,525,340)"
+         x="0"
+         y="0">14</text>
+      <!-- top-left: baseline along outer edge, up toward hub -->
+      <text
+         id="num-18"
+         font-size="98"
+         transform="matrix(-0.89868698,0.57353926,-0.93173477,-0.51810424,0,0)"
+         x="22.142027"
+         y="-284.30707"
+         style="stroke-width:5.62821">18</text>
+      <!-- top-right: opposite rotation of top-left -->
+      <text
+         id="num-4"
+         font-size="108"
+         transform="matrix(0.89868698,0.57353926,0.93173477,-0.51810424,0,0)"
+         x="382.22449"
+         y="114.30273"
+         style="stroke-width:5.62821">4</text>
+      <!-- bottom tip: upside-down so head points toward die center -->
+      <text
+         id="num-8"
+         font-size="98"
+         transform="matrix(1,0,0,-1,350,605)"
+         x="0"
+         y="0">8</text>
+    </g>
+  </g>
+</svg>
